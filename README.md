@@ -10,6 +10,11 @@ The project videos are included in [`videos/`](videos/). Open a video file from 
 
 The project report describes three flame sensors positioned to detect fire from the left, centre, and right. The Arduino reads their analogue values and uses the readings to decide whether to move toward the fire or stop and perform the extinguishing motion. The servo sweeps the water pipe between approximately 60° and 120°.
 
+
+
+https://github.com/user-attachments/assets/a6b18007-a627-4cdb-ad92-9941a9340fb4
+
+
 ## Hardware
 
 - Arduino Uno
